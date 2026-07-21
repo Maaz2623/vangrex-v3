@@ -1,10 +1,10 @@
-import { researchAgent } from "@/agents/research.agent";
+import { researchAgent } from "@/agents/main.agent";
 import { db } from "@/db";
 import { projects } from "@/db/schema";
 import { eq } from "drizzle-orm";
 
 async function main() {
-  const projectId = "8e42332b-1d83-4d14-b9ff-09793e08277a";
+  const projectId = "1cc13546-d0a3-4e60-959a-7e3cd897c1c8";
 
   const [project] = await db
     .select()
