@@ -4,10 +4,8 @@ import { gemini } from "../../model";
 import {
   createProjectFeature,
   createProjectRequirements,
+  createProjectTechStack,
 } from "../tools/research.tools";
-// import { createProjectFeature } from "../tools/research/create-project-feature";
-// import { setProjectTechStack } from "../tools/research/set-project-tech-stack";
-// import { advanceProjectPhase } from "../tools/research/advance-project-phase";
 
 export const researchAgent = new ToolLoopAgent({
   model: gemini,
@@ -88,7 +86,7 @@ Always perform actions in this order:
   tools: {
     createProjectRequirements,
     createProjectFeature,
-    // setProjectTechStack,
+    createProjectTechStack,
     // advanceProjectPhase,
   },
 });

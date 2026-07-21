@@ -22,7 +22,7 @@ export const CreateProjectFeatureSchema = z.object({
   priority: z.enum(["low", "medium", "high"]),
 });
 
-export const UpdateProjectTechStackSchema = z.object({
+export const CreateProjectTechStackSchema = z.object({
   projectId: z.uuid(),
 
   frontend: z.string().optional(),
@@ -40,8 +40,8 @@ export const UpdateProjectTechStackSchema = z.object({
   hosting: z.string().optional(),
 });
 
-export const UpdateProjectStatusSchema = z.object({
-  projectId: z.string().uuid(),
+export const ProjectPhaseSchema = z.object({
+  projectId: z.uuid(),
 
   status: z.enum(["draft", "active", "completed", "archived"]),
 

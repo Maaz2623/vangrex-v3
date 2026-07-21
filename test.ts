@@ -4,7 +4,7 @@ import { projects } from "@/db/schema";
 import { eq } from "drizzle-orm";
 
 async function main() {
-  const projectId = "e62de316-ecec-4cb4-b1f1-afc8c9104129";
+  const projectId = "8e42332b-1d83-4d14-b9ff-09793e08277a";
 
   const [project] = await db
     .select()
